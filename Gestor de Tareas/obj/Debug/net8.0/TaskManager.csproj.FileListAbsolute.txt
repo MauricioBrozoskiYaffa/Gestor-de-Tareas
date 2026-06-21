@@ -1,0 +1,14 @@
+C:\Users\brozo\Desktop\Gestor de Tareas\bin\Debug\net8.0\TaskManager.exe
+C:\Users\brozo\Desktop\Gestor de Tareas\bin\Debug\net8.0\TaskManager.deps.json
+C:\Users\brozo\Desktop\Gestor de Tareas\bin\Debug\net8.0\TaskManager.runtimeconfig.json
+C:\Users\brozo\Desktop\Gestor de Tareas\bin\Debug\net8.0\TaskManager.dll
+C:\Users\brozo\Desktop\Gestor de Tareas\bin\Debug\net8.0\TaskManager.pdb
+C:\Users\brozo\Desktop\Gestor de Tareas\obj\Debug\net8.0\TaskManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brozo\Desktop\Gestor de Tareas\obj\Debug\net8.0\TaskManager.AssemblyInfoInputs.cache
+C:\Users\brozo\Desktop\Gestor de Tareas\obj\Debug\net8.0\TaskManager.AssemblyInfo.cs
+C:\Users\brozo\Desktop\Gestor de Tareas\obj\Debug\net8.0\TaskManager.csproj.CoreCompileInputs.cache
+C:\Users\brozo\Desktop\Gestor de Tareas\obj\Debug\net8.0\TaskManager.dll
+C:\Users\brozo\Desktop\Gestor de Tareas\obj\Debug\net8.0\refint\TaskManager.dll
+C:\Users\brozo\Desktop\Gestor de Tareas\obj\Debug\net8.0\TaskManager.pdb
+C:\Users\brozo\Desktop\Gestor de Tareas\obj\Debug\net8.0\TaskManager.genruntimeconfig.cache
+C:\Users\brozo\Desktop\Gestor de Tareas\obj\Debug\net8.0\ref\TaskManager.dll
