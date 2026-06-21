@@ -1,0 +1,1 @@
+Gestor de tareas desarrollado en C# y .NET, aplicando los principios de Programación Orientada a Objetos (POO) y SOLID para lograr un código organizado, mantenible y escalable. Permite administrar tareas mediante operaciones de alta, consulta, modificación y eliminación, siguiendo buenas prácticas de desarrollo de software.
